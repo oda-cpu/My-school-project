@@ -4,9 +4,15 @@ body {
 }
   
 .container {
-    width: 80%;
+    width: 95%;
+    max-width: 800px;
     margin: auto;
     background-color: lightcyan;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 header {
@@ -37,12 +43,16 @@ footer {
 
 .btn {
     display: inline-block;
-    margin: 0 7.5px;
+    margin: 5px;
     padding: 10px 20px;
     background-color: darkblue;
     color: white;
     text-decoration: none;
     border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: blue;
 }
 
 .btn:hover {
